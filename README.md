@@ -1,332 +1,164 @@
-<!-- Repo must be named rahulk0059/rahulk0059 and be public -->
+<!-- Save this as README.md in your profile repo: github.com/rahulk0059/rahulk0059 -->
 
-<style>
-  body { background-color: #0b0d21; }
-  .ds-bg { background-color: #0b0d21; }
-</style>
-
-<header>
-  <img src="https://capsule-render.vercel.app/api/wave?color=0:a78bfa,50:6366f1,100:0b0d21&height=140&section=header" alt="space wave header" />
-</header>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,50:6366f1,100:0b0d21&height=160&section=header&text=Rahul%20Kumar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%C2%B7%20AI%20%C2%B7%20Astronomical%20Imaging%20%C2%B7%20Quantum%20ML&descSize=15&descAlignY=60" width="100%" alt="header" />
 
 <div align="center">
 
-# Hi there, I'm **Rahul**
+[![Typing tagline](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=BSc+Data+Science+%26+AI+%40+IIT+Guwahati+%C2%B7+Class+of+2028;Kaggle+competitor+%C2%B7+working+toward+Grandmaster;I+build+pipelines+that+measure+their+own+errors)](https://github.com/rahulk0059)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=BSc+Data+Science+%26+AI+at+IIT+Guwahati+%C2%B7+Class+of+2028;Active+Kaggle+competitor+%C2%B7+Aspiring+Grandmaster" alt="typing tagline" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Degree-BSc_Data_Science_%26_AI_%C2%B7_IIT_Guwahati_%C2%B7_2028-6366f1?style=flat-square" alt="Degree" />
-<img src="https://img.shields.io/badge/Kaggle-Working_toward_Grandmaster-a78bfa?style=flat-square" alt="Kaggle goal" />
-<img src="https://img.shields.io/badge/Google%20Cloud%20Skill%20Boost-58%20badges-a78bfa?style=flat-square&logo=googlecloud&logoColor=white" alt="58 Google Cloud Skill Boost badges" />
+![IIT Guwahati](https://img.shields.io/badge/IIT_Guwahati-BSc_DS%26AI_·_2028-6366f1?style=flat-square)
+![Kaggle](https://img.shields.io/badge/Kaggle-toward_Grandmaster-a78bfa?style=flat-square&logo=kaggle&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud_Skill_Boost-58_badges-6366f1?style=flat-square&logo=googlecloud&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-Agentic_AI_Foundations_Associate-a78bfa?style=flat-square)
+![Microsoft](https://img.shields.io/badge/Microsoft-SQL_AI_Developer_Associate-6366f1?style=flat-square)
 
 </div>
 
 ---
 
-<div align="center">
+## 🧑‍🚀 About me
 
-<img src="https://github-readme-stats.vercel.app/api?username=rahulk0059&show_icons=true&theme=tokyonight&bg_color=0b0d21&border_color=6366f1&hide_border=true" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulk0059&theme=tokyonight&bg_color=0b0d21&layout=compact&hide_border=true" alt="Top languages" />
+I'm a Data Science & AI undergraduate at the **Mehta School of Data Science & AI, IIT Guwahati**. I like problems where the answer can be checked against something external: a reference image, a held-out test set, a leaderboard. My projects tend to end with a table of honest numbers rather than a demo.
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=rahulk0059&theme=tokyonight&background=0B0D21&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulk0059&theme=tokyonight&bg_color=0b0d21&color=a78bfa&line=6366f1&area=true&hide_border=true" alt="Activity graph" />
-
-</div>
+- 🔭 Building astronomical image-processing pipelines on real **JWST** data
+- ⚛️ Exploring hybrid **quantum–classical** neural networks with Qiskit + PyTorch
+- 🏆 Competing on **Kaggle**, with a long-term eye on the quantitative-finance track (Jane Street, Optiver, G-Research)
+- 🧠 Strongest in Python, SQL, and gradient-boosted models (XGBoost, LightGBM, CatBoost)
 
 ---
 
-## 🧑‍💻 About Me
+## 🚀 Featured projects
 
-```python
-class Rahul:
-    name = "Rahul"
-    degree = "BSc in Data Science & AI, Mehta School of Data Science & AI, IIT Guwahati (graduating 2028)"
-    languages = ["Python", "SQL"]
-    ml_stack = ["PyTorch", "XGBoost", "LightGBM", "CatBoost"]
+### 🌌 [JWST Carina Nebula pipeline](https://github.com/rahulk0059/jwst-carina-nebula-pipeline)
 
-    # Active Kaggle competitor working toward Grandmaster
-    kaggle_path = [
-        "Andrew Ng's courses",
-        "fast.ai Parts 1-2",
-        "Kaggle Learn",
-        "Hugging Face NLP",
-    ]
+<img src="https://raw.githubusercontent.com/rahulk0059/jwst-carina-nebula-pipeline/master/out/color_rgb.png" width="100%" alt="NGC 3324 colour composite from JWST NIRCam: F444W red, F200W green, F090W blue" />
 
-    interests = [
-        "competitive programming",
-        "Kaggle quantitative-finance track (Jane Street, Optiver, G-Research)",
-        "astrophotography and space aesthetics",
-    ]
+<sub>NGC 3324 (Carina Nebula), built from JWST NIRCam program 2731. R = F444W, G = F200W, B = F090W.</sub>
 
-    coursework = {
-        "time series analysis": ["ARMA", "PACF", "EWMA"],
-        "recommender systems": ["collaborative filtering", "matrix factorization", "Jaccard similarity", "NDCG"],
-        "data visualization": [],
-        "dimensionality reduction": ["PCA", "LDA"],
-    }
+An independent astrometric reduction pipeline for JWST NIRCam. It reprojects Level-2 exposures onto a shared WCS grid, registers them against each other by star matching, sigma-clips them into deep mosaics, and then **measures itself against NASA's official `i2d` products**.
 
-    goal = "build intelligent systems that hold up in the real world"
-```
+| | |
+|---|---|
+| **Scale** | 640 calibrated exposures · 6 filters · all 8 detectors |
+| **Best accuracy** | 0.065 px median stellar offset vs. MAST (F187N), 99.3% of ~5,500 stars within 0.5 px |
+| **Memory** | Tiled streaming mosaic runs in ~4.5 GB RAM (the naive stack needs ~225 GB) |
+| **Quality** | 294 offline tests |
 
-</div>
+The part I'm proudest of: I found a 0.79 px "convention difference" was actually **my own bug** (no cross-visit registration), fixed it, and rebuilt the validation so the pipeline can't hide that kind of error again.
+
+`Python` `Astropy` `photutils` `reproject` `SciPy` `NumPy`
 
 ---
 
-## 🛠️ Tech Stack
+### ⚛️ [Hybrid QNN on MNIST](https://github.com/rahulk0059/hybrid-qnn-mnist)
 
-<div align="center">
+A PyTorch CNN feeding a Qiskit `EstimatorQNN` (ZZFeatureMap + RealAmplitudes), compared against a **parameter-matched classical twin** over 2 tasks and 3 seeds, with noisy-simulator inference on top.
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,numpy,pandas,opencv,mysql,jupyter,git,github,docker,gcp,latex" alt="Tech stack" />
+| Task | Hybrid acc | Classical twin acc |
+|---|---|---|
+| Binary (digits 0–1) | 100.0% | 99.8% |
+| Four-class (digits 0–3) | 96.6% | 97.5% |
 
-<br/><br/>
+Deliberately honest write-up: **no quantum advantage claimed**, simulator-only, validation-only model selection, and the clean test set evaluated exactly once.
 
-<img src="https://img.shields.io/badge/XGBoost-a78bfa?style=flat-square" alt="XGBoost" />
-<img src="https://img.shields.io/badge/LightGBM-6366f1?style=flat-square" alt="LightGBM" />
-<img src="https://img.shields.io/badge/CatBoost-a78bfa?style=flat-square" alt="CatBoost" />
-<img src="https://img.shields.io/badge/Matplotlib-6366f1?style=flat-square" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Astropy-a78bfa?style=flat-square" alt="Astropy" />
-<img src="https://img.shields.io/badge/SciPy-6366f1?style=flat-square" alt="SciPy" />
-
-</div>
+`Qiskit` `PyTorch` `Python`
 
 ---
 
-## 🚀 Projects
+### 🔭 [Astro image stacker](https://github.com/rahulk0059/Astro-image-stacker)
 
-<div align="center">
+Aligns and stacks long-exposure astrophotography frames to pull faint detail out of noise: ORB star alignment, sigma-clipped stacking, background gradient removal, percentile stretch. Tested on North America Nebula frames.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+Diagnosed a sigma-clipping runaway (5 iterations on 7 frames was rejecting ~35% of pixels as false outliers). Retuning dropped false rejection to **~2.6%**.
 
-### [Astro-image-stacker](https://github.com/rahulk0059/Astro-image-stacker)
-
-Python pipeline that aligns and stacks long-exposure astrophotography frames to reduce noise and reveal faint detail.
-
-**Features:** ORB star detection and alignment · sigma-clipped stacking · background gradient removal · percentile stretch
-
-Tested on North America Nebula frames from AstroBackyard. Fixed a sigma-clipping runaway (MAXITERS 5 → 1, SIGMA 4.0), cutting false rejection from ~35% to ~2.6%. Modular `src/` layout with a `main.py` CLI runner.
-
-<img src="https://img.shields.io/badge/license-MIT-6366f1?style=flat-square" alt="MIT license" />
-<img src="https://img.shields.io/badge/OpenCV-0b0d21?style=flat-square&labelColor=a78bfa" alt="OpenCV" />
-<img src="https://img.shields.io/badge/NumPy-0b0d21?style=flat-square&labelColor=a78bfa" alt="NumPy" />
-<img src="https://img.shields.io/badge/Astropy-0b0d21?style=flat-square&labelColor=a78bfa" alt="Astropy" />
-<img src="https://img.shields.io/badge/SciPy-0b0d21?style=flat-square&labelColor=a78bfa" alt="SciPy" />
-<img src="https://img.shields.io/badge/Matplotlib-0b0d21?style=flat-square&labelColor=a78bfa" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/rawpy-0b0d21?style=flat-square&labelColor=a78bfa" alt="rawpy" />
-
-    </td>
-    <td width="50%" valign="top">
-
-### AI-powered exam tool
-
-Real-time pipeline that reads phone camera feeds and sends frames to LLM APIs (Gemini and Claude).
-
-**Features:** frame-change detection · cooldown timers to control API calls · handling of SDK migrations, model deprecations and response-parsing errors
-
-<img src="https://img.shields.io/badge/Python-0b0d21?style=flat-square&labelColor=a78bfa" alt="Python" />
-<img src="https://img.shields.io/badge/Gemini_API-0b0d21?style=flat-square&labelColor=6366f1" alt="Gemini API" />
-<img src="https://img.shields.io/badge/Claude_API-0b0d21?style=flat-square&labelColor=6366f1" alt="Claude API" />
-
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-
-### Deep-space portfolio website
-
-CSS/canvas-only starfield and nebula animations, parallax scrolling, and a certifications section driven by a JSON file of my Google Cloud badges — ML/AI-relevant badges featured, with a "show all" toggle.
-
-<img src="https://img.shields.io/badge/CSS-0b0d21?style=flat-square&labelColor=a78bfa" alt="CSS" />
-<img src="https://img.shields.io/badge/Canvas-0b0d21?style=flat-square&labelColor=a78bfa" alt="Canvas" />
-<img src="https://img.shields.io/badge/JSON-0b0d21?style=flat-square&labelColor=6366f1" alt="JSON" />
-
-    </td>
-  </tr>
-</table>
-
-</div>
+`OpenCV` `NumPy` `Astropy` `SciPy` `rawpy` · MIT licensed
 
 ---
 
-## 📜 Certifications
+### More
 
-<div align="center">
+- 💧 **[Water quality prediction](https://github.com/rahulk0059/water-quality-prediction)**: machine-learning models for predicting water quality (Jupyter)
+- 📷 **AI exam tool**: real-time pipeline that reads phone-camera frames and sends them to LLM APIs (Gemini, Claude), with frame-change detection and cooldown timers to control API calls
 
-<img src="https://img.shields.io/badge/Google%20Cloud%20Skill%20Boost-58%20badges-a78bfa?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Skill Boost: 58 badges" />
+---
 
-### ⭐ Featured Badges
+## 🛠️ Tech stack
 
-<table>
-  <tr>
-    <td><img src="https://img.shields.io/badge/✅-Create_ML_Models_with_BigQuery_ML-6366f1?style=flat-square" alt="Create ML Models with BigQuery ML" /></td>
-    <td><img src="https://img.shields.io/badge/✅-Engineer_Data_for_Predictive_Modeling_with_BigQuery_ML-6366f1?style=flat-square" alt="Engineer Data for Predictive Modeling with BigQuery ML" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://img.shields.io/badge/✅-Use_Machine_Learning_APIs_on_Google_Cloud-6366f1?style=flat-square" alt="Use Machine Learning APIs on Google Cloud" /></td>
-    <td><img src="https://img.shields.io/badge/✅-Perform_Predictive_Data_Analysis_in_BigQuery-6366f1?style=flat-square" alt="Perform Predictive Data Analysis in BigQuery" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://img.shields.io/badge/✅-Prompt_Design_in_Vertex_AI_%2F_Agent_Platform-a78bfa?style=flat-square" alt="Prompt Design in Vertex AI / Agent Platform" /></td>
-    <td><img src="https://img.shields.io/badge/✅-Enhance_Gemini_Model_Capabilities-a78bfa?style=flat-square" alt="Enhance Gemini Model Capabilities" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://img.shields.io/badge/✅-Develop_GenAI_Apps_with_Gemini_and_Streamlit-a78bfa?style=flat-square" alt="Develop GenAI Apps with Gemini and Streamlit" /></td>
-    <td><img src="https://img.shields.io/badge/✅-Google_DeepMind%3A_Train_A_Small_Language_Model-a78bfa?style=flat-square" alt="Google DeepMind: Train A Small Language Model" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://img.shields.io/badge/✅-Build_Real_World_AI_Applications_with_Gemini_and_Imagen-a78bfa?style=flat-square" alt="Build Real World AI Applications with Gemini and Imagen" /></td>
-    <td><img src="https://img.shields.io/badge/✅-Analyze_Sentiment_with_Natural_Language_API-6366f1?style=flat-square" alt="Analyze Sentiment with Natural Language API" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://img.shields.io/badge/✅-Analyze_Images_with_the_Cloud_Vision_API-6366f1?style=flat-square" alt="Analyze Images with the Cloud Vision API" /></td>
-    <td><img src="https://img.shields.io/badge/✅-Analyze_Speech_and_Language_with_Google_APIs-6366f1?style=flat-square" alt="Analyze Speech and Language with Google APIs" /></td>
-  </tr>
-</table>
+[![Tech stack](https://skillicons.dev/icons?i=py,pytorch,sklearn,numpy,pandas,opencv,mysql,jupyter,git,github,docker,gcp,latex&theme=dark)](https://skillicons.dev)
 
-### 🗂️ All 58 Skill Badges
+![XGBoost](https://img.shields.io/badge/XGBoost-a78bfa?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-6366f1?style=flat-square)
+![CatBoost](https://img.shields.io/badge/CatBoost-a78bfa?style=flat-square)
+![Qiskit](https://img.shields.io/badge/Qiskit-6366f1?style=flat-square)
+![Astropy](https://img.shields.io/badge/Astropy-a78bfa?style=flat-square)
+![SciPy](https://img.shields.io/badge/SciPy-6366f1?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-a78bfa?style=flat-square)
+
+---
+
+## 📜 Certifications & experience
+
+| | |
+|---|---|
+| 🎓 **Oracle Agentic AI Foundations Associate** | Nov 2026 · scored 98% |
+| 🗄️ **Microsoft Certified: SQL AI Developer Associate** | Dec 2026 |
+| ⚛️ **Quantum Computing Virtual Internship** (1M1B × AICTE × IBM SkillsBuild) | Nov–Dec 2026 · Qiskit, final project |
+| ☁️ **Google Cloud Skill Boost** | 58 skill badges across ML/AI, data, infrastructure and security |
+| 🤖 **5-Day AI Agents Intensive** | Kaggle × Google · Dec 2025 |
+| 🐍 **Python for Everybody Specialization** | Coursera, University of Michigan |
 
 <details>
-<summary><b>Show all 58 Google Cloud Skill Boost badges</b></summary>
+<summary><b>⭐ Featured Google Cloud badges</b></summary>
+<br>
 
-<br/>
-
-#### 🤖 ML / AI / GenAI (18)
-
-1. Create ML Models with BigQuery ML
-2. Perform Predictive Data Analysis in BigQuery
-3. Use Machine Learning APIs on Google Cloud
-4. Analyze Images with the Cloud Vision API
-5. Build Custom Processors with Document AI
-6. Analyze Sentiment with Natural Language API
-7. Detect Manufacturing Defects using Visual Inspection AI
-8. Engineer Data for Predictive Modeling with BigQuery ML
-9. Automate Data Capture at Scale with Document AI
-10. Enhance Gemini Model Capabilities
-11. Google DeepMind: Train A Small Language Model
-12. Kickstarting Application Development with Gemini Code Assist
-13. Develop GenAI Apps with Gemini and Streamlit
-14. Prompt Design in Vertex AI / Agent Platform
-15. Analyze Speech and Language with Google APIs
-16. Using the Google Cloud Speech API
-17. Cloud Speech API: 3 Ways
-18. Build Real World AI Applications with Gemini and Imagen
-
-#### 📊 Data & Analytics (16)
-
-1. Build LookML Objects in Looker
-2. Get Started with Looker
-3. Analyze BigQuery Data in Connected Sheets
-4. Streaming Analytics into BigQuery
-5. Get Started with Dataplex
-6. Create a Streaming Data Lake on Cloud Storage
-7. Use APIs to Work with Cloud Storage
-8. Implement Cloud Storage and Data Protection Solutions
-9. Create a Secure Data Lake on Cloud Storage
-10. Tag and Discover BigLake Data
-11. Secure BigLake Data
-12. Store, Process, and Manage Data on Google Cloud - Console
-13. Store, Process, and Manage Data on Google Cloud - Command Line
-14. Create and Manage Cloud Spanner Instances
-15. Create and Manage Bigtable Instances
-16. Create and Manage AlloyDB Instances
-
-#### ⚙️ Infrastructure (17)
-
-1. Build Infrastructure with Terraform on Google Cloud
-2. Implementing Cloud Load Balancing for Compute Engine
-3. Connecting Cloud Networks with NCC
-4. Get Started with Eventarc
-5. Deploy Kubernetes Applications on Google Cloud
-6. Manage Kubernetes in Google Cloud
-7. Build Google Cloud Infrastructure for AWS Professionals
-8. The Basics of Google Cloud Compute
-9. Get Started with API Gateway
-10. Cloud Functions: 3 Ways
-11. App Engine: 3 Ways
-12. Implement Event-Driven Messaging and Automation Workflows
-13. Set Up a Google Cloud Network
-14. Monitor and Manage Google Cloud Resources
-15. Monitor and Log with Google Cloud Observability
-16. Monitoring in Google Cloud
-17. Set Up an App Dev Environment on Google Cloud
-
-#### 🔒 Security (4)
-
-1. Configure Service Accounts and IAM Roles for Google Cloud
-2. Privileged Access with IAM
-3. Build a Secure Google Cloud Network
-4. Secure Software Delivery
-
-#### 📦 Other (3)
-
-1. Get Started with Google Workspace Tools
-2. Develop with Apps Script and AppSheet
-3. App Building with AppSheet
+![BigQuery ML](https://img.shields.io/badge/✅-Create_ML_Models_with_BigQuery_ML-6366f1?style=flat-square)
+![Predictive Modeling](https://img.shields.io/badge/✅-Engineer_Data_for_Predictive_Modeling-a78bfa?style=flat-square)
+![ML APIs](https://img.shields.io/badge/✅-Use_Machine_Learning_APIs-6366f1?style=flat-square)
+![Gemini](https://img.shields.io/badge/✅-Enhance_Gemini_Model_Capabilities-a78bfa?style=flat-square)
+![DeepMind](https://img.shields.io/badge/✅-DeepMind:_Train_a_Small_Language_Model-6366f1?style=flat-square)
+![GenAI Apps](https://img.shields.io/badge/✅-Develop_GenAI_Apps_with_Gemini_and_Streamlit-a78bfa?style=flat-square)
 
 </details>
 
-</div>
-
 ---
 
-## 📚 Currently Learning
+## 🌠 Currently working on
 
-<div align="center">
-
-```
-                     FREE-FIRST PATH TO KAGGLE GRANDMASTER
-
-   Andrew Ng's courses ──► fast.ai Parts 1-2 ──► Kaggle Learn ──► Hugging Face NLP
-                                                                    │
-                                                                    ▼
-                                                        Kaggle Grandmaster goal
-
-   QUANT FINANCE TRACK (Kaggle)
-   Jane Street ──► Optiver ──► G-Research
+```text
+NOW      ▸ Automated astro-image processing tool: "Siril, but fully scripted and automatic"
+           (clean-room Python, a long-term ~18-month build)
+NOW      ▸ Extending the JWST pipeline toward a polished full-field colour composite
+LEARNING ▸ Andrew Ng  →  fast.ai Parts 1–2  →  Kaggle Learn  →  Hugging Face NLP
+GOAL     ▸ Kaggle Grandmaster  ·  quant-finance competitions
 ```
 
-</div>
-
 ---
 
-## 🧰 Tools I Use
+## 📊 GitHub stats
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python_3.13-0b0d21?style=flat-square&labelColor=a78bfa" alt="Python 3.13" />
-<img src="https://img.shields.io/badge/PyCharm-0b0d21?style=flat-square&labelColor=a78bfa" alt="PyCharm" />
-<img src="https://img.shields.io/badge/Jupyter-0b0d21?style=flat-square&labelColor=a78bfa" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Git_%2F_GitHub-0b0d21?style=flat-square&labelColor=a78bfa" alt="Git/GitHub" />
-<img src="https://img.shields.io/badge/LaTeX_%2F_Overleaf-0b0d21?style=flat-square&labelColor=6366f1" alt="LaTeX/Overleaf" />
-<img src="https://img.shields.io/badge/OpenCode_CLI-0b0d21?style=flat-square&labelColor=6366f1" alt="OpenCode CLI" />
-<img src="https://img.shields.io/badge/Antigravity_IDE-0b0d21?style=flat-square&labelColor=6366f1" alt="Antigravity IDE" />
-<img src="https://img.shields.io/badge/Gemini_API-0b0d21?style=flat-square&labelColor=6366f1" alt="Gemini API" />
-<img src="https://img.shields.io/badge/Claude_API-0b0d21?style=flat-square&labelColor=6366f1" alt="Claude API" />
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=rahulk0059&show_icons=true&theme=tokyonight&bg_color=0b0d21&border_color=6366f1&hide_border=true)](https://github.com/rahulk0059)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahulk0059&theme=tokyonight&bg_color=0b0d21&layout=compact&hide_border=true)](https://github.com/rahulk0059)
+
+[![GitHub streak](https://streak-stats.demolab.com?user=rahulk0059&theme=tokyonight&background=0B0D21&hide_border=true)](https://github.com/rahulk0059)
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rahulk0059&theme=tokyo-night&bg_color=0b0d21&color=a78bfa&line=6366f1&area=true&hide_border=true)](https://github.com/rahulk0059)
 
 </div>
 
 ---
 
-## 📫 Contact
+## 📫 Let's connect
 
 <div align="center">
 
-<a href="https://github.com/rahulk0059">
-  <img src="https://img.shields.io/badge/GitHub-rahulk0059-0b0d21?style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=6366f1" alt="GitHub profile: rahulk0059" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-rahulk0059-0b0d21?style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=6366f1)](https://github.com/rahulk0059)
+<!-- Add your own links below, e.g.:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul_Kumar-0b0d21?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=6366f1)](https://www.linkedin.com/in/YOUR-HANDLE)
+[![Email](https://img.shields.io/badge/Email-reach_me-0b0d21?style=for-the-badge&logo=gmail&logoColor=a78bfa&labelColor=6366f1)](mailto:YOUR-EMAIL)
+-->
 
 </div>
 
----
-
-<footer>
-  <img src="https://capsule-render.vercel.app/api/wave?color=0:6366f1,50:a78bfa,100:0b0d21&height=120&section=footer" alt="space wave footer" />
-</footer>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a78bfa,100:0b0d21&height=120&section=footer" width="100%" alt="footer" />
