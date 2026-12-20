@@ -138,34 +138,28 @@ GOAL     ▸ Kaggle Grandmaster  ·  quant-finance competitions
 ## 📊 GitHub stats
 
 <table align="center">
-  <tr>
-    <td valign="top">
-
+<tr>
+<td valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?show_icons=true&rank_icon=github&card_width=380&custom_title=GitHub%20Stats&username=rahulk0059&hide_border=false&border_radius=10&bg_color=0d1117&border_color=30363d&title_color=2dd4bf&text_color=c9d1d9&icon_color=2dd4bf&ring_color=2dd4bf">
   <img width="380" src="https://github-readme-stats.vercel.app/api?show_icons=true&rank_icon=github&card_width=380&custom_title=GitHub%20Stats&username=rahulk0059&hide_border=false&border_radius=10&bg_color=f8fafc&border_color=e2e8f0&title_color=0f766e&text_color=334155&icon_color=0d9488&ring_color=0d9488" alt="GitHub stats" />
 </picture>
-
-    </td>
-    <td valign="top">
-
+</td>
+<td valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&langs_count=6&card_width=380&custom_title=Top%20Languages&username=rahulk0059&hide_border=false&border_radius=10&bg_color=0d1117&border_color=30363d&title_color=2dd4bf&text_color=c9d1d9&icon_color=2dd4bf&ring_color=2dd4bf">
   <img width="380" src="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&langs_count=6&card_width=380&custom_title=Top%20Languages&username=rahulk0059&hide_border=false&border_radius=10&bg_color=f8fafc&border_color=e2e8f0&title_color=0f766e&text_color=334155&icon_color=0d9488&ring_color=0d9488" alt="Top languages" />
 </picture>
-
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rahulk0059&background=0D1117&stroke=30363D&ring=2DD4BF&fire=2DD4BF&currStreakNum=2DD4BF&sideNums=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&border_radius=10">
   <img src="https://streak-stats.demolab.com?user=rahulk0059&background=F8FAFC&stroke=E2E8F0&ring=0D9488&fire=0D9488&currStreakNum=0F766E&sideNums=0F766E&currStreakLabel=0D9488&sideLabels=334155&dates=64748B&border_radius=10" alt="GitHub streak" />
 </picture>
-
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <div align="center">
